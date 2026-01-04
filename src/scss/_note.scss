@@ -1,0 +1,182 @@
+.note{
+    background-color: #162240;
+    padding: 70px 0 100px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    width: 100%;
+    @media screen and(max-width:1200px){
+        padding: 40px;
+    }
+    @media screen and (max-width: 450px){
+        padding: 25px;
+    }
+    -webkit-transition: margin-left .3s ease-in-out;
+    -o-transition: margin-left .3s ease-in-out;
+    transition: margin-left .3s ease-in-out;
+
+}
+
+.note_slider{
+    position: relative;
+}
+
+input[type="radio"][name="note"]{
+    display: none;
+}
+
+#note1:checked ~ .next + .note.slide {
+    margin-left: 0;
+}
+#note2:checked ~ .next + .note.slide {
+    margin-left: -100%;
+}
+#note3:checked ~ .next + .note.slide {
+    margin-left: -200%;
+}
+
+
+#note1:checked ~ .next[for="note2"] {
+    display: block;
+}
+#note2:checked ~ .prev[for="note1"],
+#note2:checked ~ .next[for="note3"] {
+    display: block;
+}
+
+#note3:checked ~ .prev[for="note2"] {
+    display: block;
+}
+
+.note_inf{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient:vertical;
+    -webkit-box-direction:normal;
+        -ms-flex-direction:column ;
+            flex-direction:column ;
+    text-align: center;
+}
+.note_img{
+    padding-bottom: 50px;
+    @media screen and(max-width:768px){
+        padding-bottom: 25px;
+    }
+    @media screen and (max-width: 450px){
+        padding-bottom: 15px;
+    }
+}
+
+.note_text{
+    position: relative;
+    max-width: 944px;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 300;
+    font-family: "MontserratLight";
+    margin: 0 auto;
+    margin-bottom: 62px;
+    &:before {
+        content: "";
+        position: absolute;
+        left: 49%;
+        bottom: -35px;
+        width: 33px;
+        height: 4px;
+        background-color: #ffd11d;
+        @media screen and(max-width:768px){
+            bottom: -15px;
+        }
+    }
+    @media screen and(max-width:768px){
+        margin-bottom: 30px;
+        max-width: 500px;
+    }
+    @media screen and (max-width: 450px){
+        font-size: 14px;
+        line-height: 23px;
+        max-width: 300px;
+
+    }
+}
+
+.note_title{
+    font-size: 26px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "MontserratLight";
+    padding-bottom: 8px;
+    margin: 0;
+}
+
+.note_job{
+    font-size: 16px;
+    color: #ffd21d;
+    font-weight: 300;
+    font-family: "MontserratLight";
+    margin: 0;
+}
+
+.discount{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    background-color: #ffd21d;
+    padding: 75px 0 ;
+    @media screen and(max-width:1200px){
+        padding: 40px 0;
+    }
+    @media screen and(max-width:768px){
+        padding: 25px 0;
+    }
+    @media screen and(max-width:450px){
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        text-align: center;
+    }
+}
+
+.discount_title{
+    font-size: 52px;
+    color: #162240;
+    font-weight: 400;
+    font-family: "MontserratLight";
+    margin: 0;
+    @media screen and(max-width:1200px){
+        font-size: 48px;
+    }
+    @media screen and(max-width:768px){
+        font-size: 35px;
+    }
+    @media screen and(max-width:450px){
+        font-size: 24px;
+        padding-bottom: 25px;
+    }
+}
+
+.discount_button{
+    background-color: #162240;
+    color: #fff;
+    cursor: pointer;
+    border: 2px solid #162240;
+    &:hover{
+        color: #ffd21d;
+        transition: all .3s ease-in-out;
+    }
+
+}

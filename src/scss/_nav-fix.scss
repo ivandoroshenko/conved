@@ -1,0 +1,62 @@
+.nav_fix{
+    background-color: #162240;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    position: -webkit-sticky;
+    position: sticky;
+    top: -1px;
+    z-index: 2;
+
+    @media screen and (max-width: 768px){
+        position: static;
+    }
+    @media screen and (max-width: 450px){
+        display: none;
+    }
+}
+
+.nav_fix_logo{
+    padding: 20px 0 20px 100px ;
+    @media screen and (max-width: 768px){
+        padding-left: 50px;
+    }
+}
+
+.nav_fix_list{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    margin: auto;
+}
+.nav_fix_item{
+    padding-right: 55px;
+    font-size: 14px;
+    font-family: "MontserratLight";
+    text-align: right;
+    text-transform: uppercase;
+    @media screen and (max-width: 768px){
+        padding-right: 38px;
+    }
+
+    .nav_link{
+        position: relative;
+        &:before{
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            -webkit-transform: translateX(-50%);-ms-transform: translateX(-50%);transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background-color: #ffd11d;
+            transition: all 0.3s ease-in-out;
+        }
+        &:hover:before{
+            width: 100%;
+            color:#ffd11d;
+        }
+    }
+}

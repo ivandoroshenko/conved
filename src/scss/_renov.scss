@@ -1,0 +1,327 @@
+.renov{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    background: url(../../build/img/background.jpg)center center no-repeat;
+    background-size: cover;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    padding: 143px 50px 109px;
+    position: relative;
+    width: 100%;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    @media screen and(max-width:1200px){
+        padding: 90px 35px 80px;
+    }
+    @media screen and(max-width:768px){
+        padding: 45px 20px;
+    }
+    @media screen and(max-width:450px){
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+    }
+    @media screen and(max-width:320px){
+        padding: 30px 10px;
+    }
+
+    -webkit-transition: margin-left .3s ease-in-out;
+
+    -o-transition: margin-left .3s ease-in-out;
+
+    transition: margin-left .3s ease-in-out;
+}
+
+input[type="radio"][name="renov"]{
+    display: none;
+}
+
+
+
+.prev,
+.next {
+    display: none;
+    z-index: 1;
+}
+
+#renov1:checked ~ .next + .renov.slide{
+    margin-left: 0;
+}
+#renov2:checked ~ .next + .renov.slide{
+    margin-left: -100%;
+}
+#renov3:checked ~ .next + .renov.slide{
+    margin-left: -200%;
+}
+#renov4:checked ~ .next + .renov.slide {
+    margin-left: -300%;
+}
+
+#renov1:checked ~ .next[for="renov2"] {
+    display: block;
+}
+
+#renov2:checked ~ .prev[for="renov1"],
+#renov2:checked ~ .next[for="renov3"] {
+    display: block;
+}
+#renov3:checked ~ .prev[for="renov2"],
+#renov3:checked ~ .next[for="renov4"] {
+    display: block;
+}
+#renov4:checked ~ .prev[for="renov3"] {
+    display: block;
+}
+
+#renov1:checked ~ .slider .renov_button[for="renov1"]{
+    background-color: #ffd21d;
+}
+#renov2:checked ~ .slider .renov_button[for="renov2"]{
+    background-color: #ffd21d;
+}
+#renov3:checked ~ .slider .renov_button[for="renov3"]{
+    background-color: #ffd21d;
+}
+#renov4:checked ~ .slider .renov_button[for="renov4"]{
+    background-color: #ffd21d;
+}
+
+
+
+
+
+.renov_slider,
+.note_slider,
+.intro_slider{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: nowrap;
+        flex-wrap: nowrap;
+    overflow: hidden;
+}
+
+
+.prev,
+.next{
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    &:before {
+        opacity: 0;
+        transition: opacity .3s ease-in-out;
+    }
+
+    &:hover:before,
+    &:focus:before {
+        opacity: 1;
+    }
+}
+
+.prev,
+.house_prev{
+    left: 25px;
+    @media screen and (max-width: 450px) {
+        left: 5px;
+    }
+    &:before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0px;
+        height: 0px;
+        border-top: 20px solid transparent;
+        border-right: 33px solid #ffd21d;
+        border-bottom: 20px solid transparent;
+    }
+
+}
+
+
+
+.next,
+.house_next{
+    right: 25px;
+    position: absolute;
+    @media screen and (max-width: 450px) {
+        right: 5px;
+    }
+    &:before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0px;
+        height: 0px;
+        border-top: 20px solid transparent;
+        border-left: 33px solid #ffd21d;
+        border-bottom: 20px solid transparent;
+    }
+}
+
+.prev_img,
+.next_img{
+    @media screen and (max-width: 450px) {
+        max-width: 25px;
+
+    }
+}
+
+
+.renov_inf {
+    width: 50%;
+    padding-left: 130px;
+    padding-bottom: 89px;
+    @media screen and (max-width: 1024px){
+        padding-left: 55px;
+        padding-bottom: 0px;
+        width: 58%;
+    }
+    @media screen and (max-width: 768px){
+        padding-left: 78px;
+        width: 75%;
+    }
+    @media screen and (max-width: 450px){
+        padding:0;
+    }
+
+}
+
+
+.renov_title{
+    // padding-top: 130px;
+    max-width: 400px;
+    font-size: 70px;
+    color: #ffffff;
+    font-family: "MontserratRegular", sans-serif;
+    @media screen and (max-width: 1024px){
+        font-size: 65px;
+    }
+    @media screen and (max-width: 768px){
+        font-size: 50px;
+    }
+    @media screen and (max-width: 450px){
+        font-size: 40px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    @media screen and (max-width: 320px){
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+}
+.renov_text{
+    max-width: 441px;
+    font-size: 20px;
+    line-height: 36px;
+    color: #ffffff;
+    font-family: "MontserratLight", sans-serif;
+    @media screen and (max-width: 1024px){
+        font-size: 20px;
+    }
+    @media screen and (max-width: 768px){
+        font-size: 18px;
+    }
+    @media screen and (max-width: 450px){
+        font-size: 16px;
+        line-height: 32px;
+        text-align: center;
+    }
+    @media screen and (max-width: 320px){
+        font-size: 12px;
+        line-height: 28px;
+    }
+}
+
+.renov_img{
+    position: relative;
+    z-index: 0;
+    width: 50%;
+    // padding-left: 130px;
+    &:before{
+        content: '';
+        position: absolute;
+        left: 80px;
+        top: -45px;
+        width: 370px;
+        height: 440px;
+        z-index: -1;
+        border: 6px solid #ffd21d;
+        @media screen and (max-width: 768px){
+            width: 0;
+            height: 0;
+            border: none;
+        }
+    }
+    @media screen and (max-width: 1024px){
+        width: 66%;
+    }
+    @media screen and (max-width: 450px){
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+    }
+    
+    img{
+        @media screen and (max-width: 768px){
+            max-width: 260px;
+        }
+        @media screen and (max-width: 450px){
+            max-width: 285px;
+        }
+        @media screen and (max-width: 320px){
+            max-width: 220px;
+        }
+    }
+}
+
+.slider{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+            transform: translateX(-50%);
+    bottom: 50px;
+    @media screen and (max-width: 768px){
+        bottom: 30px;
+    }
+    @media screen and (max-width: 450px){
+        bottom: 15px;
+    }
+    @media screen and (max-width: 320px){
+        bottom: 11px;
+    }
+}
+
+.renov_button,
+.house_slide_button{
+    background-color: #fff;
+    width:10px;
+    height: 10px;
+    position: absolute;
+    bottom: 0;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+    position: static;
+    @media screen and (max-width: 320px){
+        width: 8px;
+        height: 8px;
+    }
+    &:active{
+        background-color: #ffd21d;
+    }
+}
+

@@ -1,0 +1,145 @@
+.footer_img{
+    background-color: #f7f7fb;
+    cursor: pointer;
+    &:not(:last-child){
+        border-bottom:1px solid #e0e2e9;
+    }
+    &:hover{
+        background-color: #eff1f9;
+        transition: all .3s ease-in-out;
+    }
+    a{
+        padding: 40px 49px;
+            @media screen and (max-width: 1200px){
+                padding: 26px 44px;
+            }
+            @media screen and (max-width: 768px){
+                padding: 20px 35px;
+            }
+            @media screen and (max-width: 450px){
+                padding: 19px 23px;
+            }
+            @media screen and (max-width: 411px){
+                padding: 19px 20px;
+            }
+    }
+    svg{
+        width: 22px;
+        height: 100px;
+        color: #bfc1cd;
+        @media screen and (max-width: 450px){
+            width: 23px;
+            height: 80px;
+        }
+        @media screen and (max-width: 411px){
+            width: 28px;
+            height: 80px;
+        }
+        @media screen and (max-width: 360px){
+            width: 20px;
+            height: 70px;
+        }
+
+        
+        &:hover{
+            color: #15213f;
+            transition: all .2s ease-in-out;
+        }
+        
+    }
+
+}
+
+.footer_inf{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    padding-top: 166px;
+    margin: 0 auto;
+    @media screen and (max-width: 1200px){
+        padding-top: 80px;
+    }
+    @media screen and (max-width: 768px){
+        padding: 50px 15px 0 ;
+}
+}
+
+.footer_social{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    @media screen and (max-width: 450px){
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: row;
+                flex-direction: row;
+    }
+}
+
+.footer_title{
+    margin-bottom: 80px;
+    @media screen and (max-width: 768px){
+        margin-bottom: 45px;
+    }
+}
+
+.footer_text{
+    margin: 0 0 22px 0 ;
+    padding: 0;
+    @media screen and (max-width: 768px){
+        font-size: 13px;
+    }
+}
+
+.tel_number{
+    font-size: 38px;
+    color: #333333;
+    font-family: "MontserratMedium";
+    text-align: center;
+    @media screen and (max-width: 768px){
+        font-size: 30px;
+    }
+
+}
+
+.footer_email{
+    margin:0 0 135px;
+    @media screen and (max-width: 768px){
+        margin-bottom: 90px;
+    }
+    @media screen and (max-width: 450px){
+        margin-bottom: 40px;
+    }
+}
+.email{
+    max-width: 616px;
+    font-size: 20px;
+    line-height: 44px;
+    color: #333333;
+    font-weight: 300;
+    font-family: "MontserratLight";
+    text-align: center;
+}
+
+.subscript{
+    font-size: 14px;
+    color: rgba(22, 34, 64, .3);
+    font-weight: 300;
+    font-family: "MontserratLight";
+    text-align: center;
+    
+}

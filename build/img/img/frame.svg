@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 50" width="30" height="50">
+	<defs>
+		<image width="30" height="50" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAyCAMAAAB8gJvdAAAAAXNSR0IB2cksfwAAAJxQTFRF////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////RWkLIgAAADR0Uk5TAAVMkcbo+BCA6v/rWPqzbjkXA5bvfxUUraeT/GmUV2xr6agWBvmSxG3FOzqyE03sfjiBxx4ikScAAAEvSURBVHic7ZTZcoJAEEVbFGVuAEWBiPvIEowxuPz/v2WAgGyDP2A/zdSponuKvoeoqIEyHKnjsToaKgNq1kRjKOtDm9SprgKGOZ1Z1mxqGoCqV+B8AdiOW1w/HRtYzEu6BDyr+jHLA5YFX2G9ac6yWWObn3bAvjUqHYBdNjPHsU2JjuDp/Bpsvwv7NjSigMHpokQOWEAKQrcbuyEUimB2UyITK/pCLMN7nIjhW4bPYBRC0lo0R0hAIMMBILCMEr3xGzdx7zK9WEWGswyni3zqj0FPiH5EiEQEL5LWIX4pSHoDLI2/m8VfKg8PLJOfUM+hTYV6/tW37RVXrr1af7+qvVya1/J9l2tNmqJ0nio3vvn+LTZDgFeVm85/T57CTu4NYVOq++jBDYM/IuX5i/8AT0wZk8SKaVgAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		tspan { white-space:pre }
+	</style>
+	<g id="slider">
+		<g id="Content">
+			<g id="scroll icon" style="opacity: 0.102">
+				<use id="frame" href="#img1" x="0" y="0" />
+			</g>
+		</g>
+	</g>
+</svg>
