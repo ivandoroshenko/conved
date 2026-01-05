@@ -4,7 +4,7 @@
     overflow: hidden;
     cursor: pointer;
 
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         flex-direction: column;
     }
     .house_slide {
@@ -12,7 +12,7 @@
         position: relative;
         display: -webkit-box;display: -ms-flexbox;display: flex;
        
-        @media screen and(max-width:768x){
+        @media screen and (max-width:768x){
             display: none;
         }
 
@@ -51,6 +51,9 @@
     max-width: 200px;
     top: 50%;
     left: 25%;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
     &:before{
         content:'';
         width:100px;
@@ -59,19 +62,19 @@
         position: absolute;
         top:-100%;
         left: 25%;
-        @media screen and(max-width:768px){
+        @media screen and (max-width:768px){
             top: -120px
         }
-        @media screen and(max-width:450px){
+        @media screen and (max-width:450px){
             top:-100%;
         }
 
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         font-size: 27px;
         left: 0;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         left: 25%;
         font-size: 46px;
 
@@ -92,10 +95,10 @@
     background-color: #f7f8fc;
     border-bottom: 1px solid #bec2cd;
     cursor: pointer;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         padding: 30px 0;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         padding: 13px 0;
     }
 
@@ -122,7 +125,7 @@
     font-family: "MontserratMedium";
     text-align: center;
     text-transform: uppercase;
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         font-size: 15px;
     }
 }
@@ -138,13 +141,13 @@
     -webkit-box-align: center;
         -ms-flex-align: center;
             align-items: center;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         padding: 35px 0;
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         padding: 25px 0;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         padding: 0;
         -webkit-box-orient: vertical;
         -webkit-box-direction: normal;
@@ -154,17 +157,17 @@
 }
 
 .brand_img {
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         border-bottom: 1px solid #bebfc1;
         width: 100%;
         padding: 20px;
 
     }
     img{
-        @media screen and(max-width:768px){
+        @media screen and (max-width:768px){
             width: 80%;
         }
-        @media screen and(max-width:450px){
+        @media screen and (max-width:450px){
             width: 45%;
         }
     }
@@ -182,10 +185,10 @@
     left: 50%;
     display: none;
     transform: translate(-50%, -50%);
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         width: 100%;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         display: none;
     }
 }

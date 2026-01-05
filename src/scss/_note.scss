@@ -12,7 +12,7 @@
     -ms-flex-negative: 0;
         flex-shrink: 0;
     width: 100%;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         padding: 40px;
     }
     @media screen and (max-width: 450px){
@@ -67,7 +67,7 @@ input[type="radio"][name="note"]{
 }
 .note_img{
     padding-bottom: 50px;
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         padding-bottom: 25px;
     }
     @media screen and (max-width: 450px){
@@ -92,11 +92,11 @@ input[type="radio"][name="note"]{
         width: 33px;
         height: 4px;
         background-color: #ffd11d;
-        @media screen and(max-width:768px){
+        @media screen and (max-width:768px){
             bottom: -15px;
         }
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         margin-bottom: 30px;
         max-width: 500px;
     }
@@ -136,13 +136,13 @@ input[type="radio"][name="note"]{
             align-items: center;
     background-color: #ffd21d;
     padding: 75px 0 ;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         padding: 40px 0;
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         padding: 25px 0;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         -webkit-box-orient: vertical;
         -webkit-box-direction: normal;
             -ms-flex-direction: column;
@@ -157,13 +157,13 @@ input[type="radio"][name="note"]{
     font-weight: 400;
     font-family: "MontserratLight";
     margin: 0;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         font-size: 48px;
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         font-size: 35px;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         font-size: 24px;
         padding-bottom: 25px;
     }

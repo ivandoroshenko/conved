@@ -12,19 +12,19 @@
     width: 100%;
     -ms-flex-negative: 0;
         flex-shrink: 0;
-    @media screen and(max-width:1200px){
+    @media screen and (max-width:1200px){
         padding: 90px 35px 80px;
     }
-    @media screen and(max-width:768px){
+    @media screen and (max-width:768px){
         padding: 45px 20px;
     }
-    @media screen and(max-width:450px){
+    @media screen and (max-width:450px){
         -webkit-box-orient: vertical;
         -webkit-box-direction: normal;
             -ms-flex-direction: column;
                 flex-direction: column;
     }
-    @media screen and(max-width:320px){
+    @media screen and (max-width:320px){
         padding: 30px 10px;
     }
 
@@ -33,6 +33,10 @@
     -o-transition: margin-left .3s ease-in-out;
 
     transition: margin-left .3s ease-in-out;
+}
+
+.renov_slider {
+    position: relative;
 }
 
 input[type="radio"][name="renov"]{

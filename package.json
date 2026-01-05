@@ -1,0 +1,16 @@
+{
+  "name": "mentor-home",
+  "version": "1.0.0",
+  "description": "Portfolio landing page",
+  "main": "index.html",
+  "scripts": {
+    "sass": "sass src/scss:build/css",
+    "sass:watch": "sass --watch src/scss:build/css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.69.5"
+  }
+}
