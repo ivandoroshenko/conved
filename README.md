@@ -1,4 +1,4 @@
-# Mentor Home - Portfolio Landing Page
+# Home - Portfolio Landing Page
 
 ## Project Overview
 
@@ -151,3 +151,4 @@ npm run sass
 ## License
 
 © 2025 Evatheme. All Rights Reserved.
+
